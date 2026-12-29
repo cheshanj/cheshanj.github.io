@@ -87,3 +87,6 @@ iframe{display:block;width:100%;height:calc(90vh - 68px);height:calc(90dvh - 68p
  @starting-style{dialog[open],dialog[open]::backdrop{opacity:0}dialog[open]{transform:translateY(18px) scale(.98)}}
  @media(hover:hover){.actions a:hover,button:hover,nav a:hover{transform:translateY(-3px)}}
 }
+
+.arrow{vertical-align:-.13em}
+.mention{color:inherit}
