@@ -15,22 +15,38 @@ li{margin-bottom:3px}
 p{margin:0 0 6px}
 @media screen{body{padding:clamp(18px,5vw,48px);overflow-wrap:anywhere}}
 @media screen and (max-width:520px){.head{display:block}}
-</style>
+
+h2{font-size:11pt;margin:22px 0 12px}
+h3{font-size:11.5pt}
+li{margin-bottom:5px}
+ul{margin-bottom:17px}
+.contact a{white-space:nowrap}
+@media screen{
+ body{max-width:740px;margin:auto;font:16px/1.55 Arial,sans-serif;padding:clamp(20px,5vw,42px)}
+ h1{font-size:clamp(24px,5vw,34px);text-wrap:balance}
+ .role{font-size:16px;text-wrap:balance;margin:10px 0}
+ .contact{font-size:14px;line-height:1.7}
+ .contact a{text-decoration:underline;text-underline-offset:3px}
+ h2{margin:32px 0 18px;font-size:14px}
+ .head{display:block}h3{font-size:18px}h3 span{display:block;font-size:16px}
+ time{font-size:14px}li{margin-bottom:9px}ul{margin:10px 0 25px}
+ p{margin-bottom:12px}
+ .print{display:none}
+}
+@media print{.screen{display:none}body{line-height:1.38}}
+@media print{h3 span:before{content:"· "}} </style>
 <h1>Cheshan Panawaththe Widanelage</h1>
 <p class=role>Security researcher &amp; IT systems specialist</p>
-<p class=contact>British Columbia, Canada &nbsp;·&nbsp; <a href="https://cheshanj.github.io/">cheshanj.github.io</a> &nbsp;·&nbsp; <a href="https://github.com/cheshanj">github.com/cheshanj</a> &nbsp;·&nbsp; <a href="https://linkedin.com/in/cheshan-jayathilaka">linkedin.com/in/cheshan-jayathilaka</a><br>Also known as Cheshan Jayathilaka</p>
+<p class="contact print">British Columbia, Canada &nbsp;·&nbsp; <a href="https://cheshanj.github.io/">cheshanj.github.io</a> &nbsp;·&nbsp; <a href="https://github.com/cheshanj">github.com/cheshanj</a> &nbsp;·&nbsp; <a href="https://linkedin.com/in/cheshan-jayathilaka">linkedin.com/in/cheshan-jayathilaka</a><br>Also known as Cheshan Jayathilaka</p><div class="contact screen">British Columbia, Canada<br><a href="https://cheshanj.github.io/">Portfolio</a>　<a href="https://github.com/cheshanj">GitHub</a>　<a href="https://linkedin.com/in/cheshan-jayathilaka">LinkedIn</a><br>Also known as Cheshan Jayathilaka</div>
 <h2>Experience</h2>
-<div class=head><h3>Business Systems Technician <span>· Bigfoot Crane Company</span></h3><time>Feb 2026 – Present</time></div>
-<ul><li>Support more than 40 users across Windows, Active Directory, Entra ID and Microsoft 365.</li><li>Build and extend Business Central apps in AL for service tickets, purchasing and warehouse work.</li><li>Built the company’s IT help desk app with Power Platform tools.</li><li>Manage more than 40 devices in Intune, with Conditional Access, Defender and Purview.</li></ul>
-<div class=head><h3>Software Test Engineer <span>· Azuraa.com (EIGHT25MEDIA in Sri Lanka)</span></h3><time>Mar 2019 – Dec 2022</time></div>
-<ul><li>Promoted twice, to Senior Engineer – Quality Assurance.</li><li>Owned QA for web, iOS and Android projects, from test planning to release sign-off.</li><li>Logged and retested more than 1,200 defects and mentored five junior engineers.</li></ul>
-<div class=head><h3>Automation Associate Specialist <span>· Virtusa</span></h3><time>Mar – Dec 2017</time></div>
+<div class=head><h3>Business Systems Technician <span>Bigfoot Crane Company</span></h3><time>Feb 13, 2026 – Present</time></div>
+<ul><li>Support 40+ users across Windows, Active Directory, Entra ID and Microsoft 365.</li><li>Build and extend Business Central apps in AL for service tickets, purchasing and warehouse work.</li><li>Built a Power Platform help desk app that tracked 100+ support tickets in 2026.</li><li>Manage 40+ devices in Intune, with Conditional Access, Defender and Purview.</li></ul>
+<div class=head><h3>Software Test Engineer <span>Azuraa.com (EIGHT25MEDIA in Sri Lanka)</span></h3><time>Mar 2019 – Dec 2022</time></div>
+<ul><li>Earned two promotions, reaching Senior Engineer – Quality Assurance.</li><li>Owned QA for web, iOS and Android projects, from test planning to release sign-off.</li><li>Logged and retested 1,200+ defects in Jira and mentored five junior engineers.</li></ul>
+<div class=head><h3>Automation Associate Specialist <span>Virtusa</span></h3><time>Mar – Dec 2017</time></div>
 <ul><li>Built more than 50 automated tests with Java, Selenium, Appium and SeeTest.</li></ul>
 <h2>Security research</h2>
-<p><a href="https://github.com/cheshanj/security-research"><b>Four published findings, two CVEs</b></a>, all publicly credited:</p>
-<ul><li>JetBrains YouTrack (CVE-2026-146679) and pypdf (CVE-2026-145085)</li><li>GNS3 server and OpenShadingLanguage (GitHub security advisories)</li><li>Listed on Microsoft’s <a href="https://msrc.microsoft.com/special-mention">MSRC Special Mentions</a> page</li></ul>
-<p><b>Current research:</b> how online piracy networks recover after takedowns</p>
-<p><b>Interests:</b> anti-piracy defence, penetration testing, offensive security, cyberwarfare, mobile and data security</p>
+<p><a href="https://github.com/cheshanj/security-research"><b>Four published findings, two CVEs</b></a>.</p><p>JetBrains YouTrack · <a href="https://www.cve.org/CVERecord?id=CVE-2026-146679">CVE-2026-146679</a> (identity)<br>pypdf · <a href="https://www.cve.org/CVERecord?id=CVE-2026-145085">CVE-2026-145085</a> (resource limits)<br>GNS3 server (access control) and OpenShadingLanguage (memory safety)</p><p><a href="https://msrc.microsoft.com/special-mention">Microsoft Security Response Center · Special Mentions</a></p>
 <h2>Selected projects</h2>
 <p><a href="https://github.com/cheshanj/BlurIt"><b>BlurIt</b></a> – hides local screens when someone approaches during a remote session.</p>
 <p><a href="https://github.com/cheshanj/agent-move"><b>agent-move</b></a> – moves AI coding sessions and settings between computers.</p>
